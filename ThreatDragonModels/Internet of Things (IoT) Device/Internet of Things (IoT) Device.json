@@ -2640,7 +2640,8 @@
               "threats": []
             }
           }
-        ]
+        ],
+        "description": "aaa"
       }
     ],
     "diagramTop": 1,
